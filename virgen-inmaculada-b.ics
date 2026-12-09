@@ -115,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:j12-3729@asturfutbol-cal
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Madrid:20261219T133000
-DTEND;TZID=Europe/Madrid:20261219T151500
+DTSTART;TZID=Europe/Madrid:20261220T120000
+DTEND;TZID=Europe/Madrid:20261220T134500
 SUMMARY:J12: C.D. Virgen Inmaculada "B" vs C.D. Montevil "B"
 LOCATION:COLEGIO INMACULADA(H.SINTETICA)
 DESCRIPTION:Jornada 12 - 3ª Cadete. Generado automáticamente desde Asturfutbol
@@ -228,6 +228,15 @@ DTEND;VALUE=DATE:20270411
 SUMMARY:J24: Inter de Roces "B" vs C.D. Virgen Inmaculada "B" (hora por confirmar)
 LOCATION:MAXIMINO MARTÍNEZ SUÁREZ Nº2(H.SINTETICA)
 DESCRIPTION:Jornada 24 - 3ª Cadete. Generado automáticamente desde Asturfutbol
+END:VEVENT
+BEGIN:VEVENT
+UID:j25-3729@asturfutbol-cal
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:J25: C.D. Virgen Inmaculada "B" vs C.D. La Braña "A" (hora por confirmar)
+LOCATION:COLEGIO INMACULADA(H.SINTETICA)
+DESCRIPTION:Jornada 25 - 3ª Cadete. Generado automáticamente desde Asturfutbol
 END:VEVENT
 BEGIN:VEVENT
 UID:j27-3729@asturfutbol-cal
